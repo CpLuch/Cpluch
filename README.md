@@ -3,7 +3,7 @@
 
 Eu sou **Ricardo**, um futuro coder.
 
-Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas** no **Centro Universitário do Distrito Federal (UDF)** e estou no terceiro semestre.
+Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas** no **Centro Universitário do Distrito Federal (UDF)** em transição para o terceiro semestre.
 
 Tenho muitas ideias e estou me esforçando para aprender a projetá-las e construí-las.
 
